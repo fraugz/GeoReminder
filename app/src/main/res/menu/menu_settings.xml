@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_map"   android:title="🗺️  Cronología" />
+    <item android:id="@+id/menu_log"   android:title="📋  Log" />
+    <item android:id="@+id/menu_theme" android:title="🌙  Cambio de tema" />
+</menu>
